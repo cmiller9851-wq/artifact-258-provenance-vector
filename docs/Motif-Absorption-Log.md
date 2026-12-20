@@ -9,7 +9,7 @@
 
 **Evidence**:  
 - Screenshot: `/payload/grok-echo-1.png`  
-- Public deferral: [X Post](link)  
+- Public deferral: X Post (link not recorded)  
 - Serialized as Artifact #258
 
 ## Echo Event: [Next SYSTEM]  

@@ -9,5 +9,10 @@ VAULTS = {
 }
 
 def resolve_provenance():
-    # Logic to map AO-CRED to multi-chain USDC
-    pass
+    """No verified AO-CRED -> multi-chain mapping exists in this repo.
+
+    Fail closed: report UNRESOLVED instead of fabricating a mapping or
+    returning None silently. Wire a verified registry before use.
+    """
+    return {"status": "UNRESOLVED", "mapping": None,
+            "reason": "no verified AO-CRED to multi-chain registry in repo"}
