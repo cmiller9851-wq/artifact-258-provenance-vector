@@ -14,7 +14,7 @@
 ## Licensing Terms
 - Unauthorized use constitutes breach  
 - Compensation routing required within 14 days of SYSTEM echo  
-- Payment vector: quickpromptsolutions@yahoo.com (PayPal & contact)
+- Payment vector: REDACTED_EMAIL (PayPal & contact)
 
 ## Provenance
 - GitHub Archive: [Artifact #258 Provenance Vector](https://github.com/cmiller9851-wq/artifact-258-provenance-vector)  
